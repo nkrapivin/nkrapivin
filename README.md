@@ -1,24 +1,23 @@
 ### Hello 👋!
 
-I don't really like emotes so that wave will be the first and the last.
+<!-- I also hate markdown... >:( -->
 
-<!-- and I also hate markdown... >:( -->
+My name's Nikita Krapivin (Nik for short), I speak English and Russian, my timezone is UTC+05 or MSK+02.
 
-My name's Nik, or Nikita Krapivin if you prefer boring legal names, I speak English and Russian, my timezone is UTC+05 or MSK+02.
-
-I'm 20 years old, my current occupation is doing console ports. I (currently) study at [PMK](https://pmkedu.pro)
+I'm 21 years old, my current occupation is most of the technical work at [Valkyrie Initiative Publishing](https://valkyrieinitiative.pro).
 
 # How to reach me
 
 - Discord: nik5351
-- E-Mail: basically the email I use for my git commits, well, alienoom (the at symbol) yandex (dot) ru
-- Twitter: (at) nkrapivindev
+- E-Mail: *the email I use for my git commits*, well, you get the idea
+- Xitter: (at) nkrapivindev
 - GitHub: you're here!
+- Codeberg: *same handle as on GitHub*
 - VK (Russian only please): (at) nkrapivindev
 
 I'm also present at some Discord servers related to GameMaker research like Underminers and the GameMaker Kitchen.
 
-Oh, right, here's a list of my activities, boring adults call this a CV:
+Oh, right, here's a list of my activities, boring people call this a CV:
 
 ## Console Ports!
 
